@@ -1,0 +1,17 @@
+# Core data analysis
+numpy
+pandas
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Cheminformatics and molecular analysis
+rdkit
+
+# Exploratory machine learning
+scikit-learn
+
+# Notebook environment
+jupyter
+ipykernel
