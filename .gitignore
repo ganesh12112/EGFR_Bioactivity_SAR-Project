@@ -1,0 +1,22 @@
+# Database files
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Large datasets
+data/input/
+data/processed/
+data/output/
+
+# Large similarity file
+EGFR_Tanimoto_Similarity_Sample.csv
+
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
